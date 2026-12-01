@@ -139,6 +139,10 @@ a { color: inherit; }
   transition: background 0.2s ease;
 }
 .site-nav .nav-cta:hover { background: var(--maroon-deep); }
+.site-nav .nav-donate,
+.site-nav .nav-donate.is-active { background: var(--green); color: var(--black); }
+.site-nav .nav-donate:hover { background: var(--green-deep); color: var(--white); }
+.site-nav .nav-donate + .nav-cta { margin-left: calc(clamp(16px, 3vw, 36px) * -0.5); }
 
 .nav-toggle {
   display: none;
@@ -537,6 +541,7 @@ a { color: inherit; }
   .site-nav a:not(.nav-cta)::after { display: none; }
   .site-nav a.is-active { color: var(--maroon); }
   .site-nav .nav-cta { margin-top: 16px; text-align: center; border-bottom: 0; }
+  .site-nav .nav-donate + .nav-cta { margin-left: 0; margin-top: 10px; }
 
   .hero-inner,
   .statements,

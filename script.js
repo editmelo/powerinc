@@ -5,7 +5,7 @@
 
   // Clean URLs (/about, /programs, ...) map to sections on this one page.
   // vercel.json rewrites these paths to index.html so direct visits and refreshes work.
-  var SECTIONS = ["about", "programs", "board", "contact"];
+  var SECTIONS = ["about", "programs", "board", "donate", "contact"];
 
   function sectionFromPath(path) {
     var slug = path.replace(/^\/+|\/+$/g, "").toLowerCase();

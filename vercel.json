@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/(about|programs|board|contact)",
+      "source": "/(about|programs|board|donate|contact)",
       "destination": "/index.html"
     }
   ]

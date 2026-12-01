@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <!-- PayPal hosted button SDK (load once per page) -->
+  <script src="https://www.paypal.com/sdk/js?client-id=BAApj_huLrCW31uYtKk6DsZtpIQrcARiEwmH7aPsmOyMMenhzOvn0tsr5NZU2whjOYAOCBUS-FPipPTxPw&components=hosted-buttons&enable-funding=venmo&currency=USD"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -172,6 +174,24 @@
       </div>
     </section>
 
+    <!-- Donate -->
+    <section class="section donate" id="donate" aria-labelledby="donate-title">
+      <div class="wrap donate-inner">
+        <div>
+          <h2 class="section-title" id="donate-title">Support Our Work</h2>
+          <p class="donate-lead">Your gift helps POwER, Inc. bring holistic programs to more individuals and families. Give securely with PayPal, Venmo, or a card.</p>
+        </div>
+        <div class="donate-card">
+          <div id="paypal-container-YP2AG58X4ZEY2"></div>
+          <script>
+            paypal.HostedButtons({
+              hostedButtonId: "YP2AG58X4ZEY2",
+            }).render("#paypal-container-YP2AG58X4ZEY2")
+          </script>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact-inner">
@@ -197,6 +217,7 @@
         <a href="/about">About</a>
         <a href="/programs">Programs</a>
         <a href="/board">Board</a>
+        <a href="/donate">Donate</a>
         <a href="/contact">Contact</a>
         <a href="https://www.girlssteminstitute.org/" target="_blank" rel="noopener">Girls STEM Institute</a>
       </nav>

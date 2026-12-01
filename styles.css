@@ -451,6 +451,25 @@ a { color: inherit; }
 .contact-email:hover { color: var(--green); }
 .contact :focus-visible { outline-color: var(--white); }
 
+/* Donate */
+.donate { background: #f2f8ee; border-top: 6px solid var(--green); }
+.donate-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+}
+.donate-lead { max-width: 44ch; margin-top: 4px; }
+.donate-card {
+  background: var(--white);
+  border: 1.5px solid var(--green-deep);
+  border-radius: 16px;
+  padding: clamp(20px, 3vw, 32px);
+  width: 100%;
+  max-width: 420px;
+  min-height: 120px;
+}
+
 /* Footer */
 .site-footer {
   background: var(--black);
@@ -522,6 +541,7 @@ a { color: inherit; }
   .hero-inner,
   .statements,
   .program,
+  .donate-inner,
   .contact-inner { grid-template-columns: 1fr; }
 
   .hero-inner { align-items: start; }
